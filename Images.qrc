@@ -1,0 +1,175 @@
+<RCC>
+    <qresource prefix="/new/Resources/Character">
+        <file>Resources/Character/Attack__000.png</file>
+        <file>Resources/Character/Attack__001.png</file>
+        <file>Resources/Character/Attack__002.png</file>
+        <file>Resources/Character/Attack__003.png</file>
+        <file>Resources/Character/Attack__004.png</file>
+        <file>Resources/Character/Attack__005.png</file>
+        <file>Resources/Character/Attack__006.png</file>
+        <file>Resources/Character/Attack__007.png</file>
+        <file>Resources/Character/Attack__008.png</file>
+        <file>Resources/Character/Attack__009.png</file>
+        <file>Resources/Character/Climb_000.png</file>
+        <file>Resources/Character/Climb_001.png</file>
+        <file>Resources/Character/Climb_002.png</file>
+        <file>Resources/Character/Climb_003.png</file>
+        <file>Resources/Character/Climb_004.png</file>
+        <file>Resources/Character/Climb_005.png</file>
+        <file>Resources/Character/Climb_006.png</file>
+        <file>Resources/Character/Climb_007.png</file>
+        <file>Resources/Character/Climb_008.png</file>
+        <file>Resources/Character/Climb_009.png</file>
+        <file>Resources/Character/Dead__000.png</file>
+        <file>Resources/Character/Dead__001.png</file>
+        <file>Resources/Character/Dead__002.png</file>
+        <file>Resources/Character/Dead__003.png</file>
+        <file>Resources/Character/Dead__004.png</file>
+        <file>Resources/Character/Dead__005.png</file>
+        <file>Resources/Character/Dead__006.png</file>
+        <file>Resources/Character/Dead__007.png</file>
+        <file>Resources/Character/Dead__008.png</file>
+        <file>Resources/Character/Dead__009.png</file>
+        <file>Resources/Character/Idle__000.png</file>
+        <file>Resources/Character/Idle__001.png</file>
+        <file>Resources/Character/Idle__002.png</file>
+        <file>Resources/Character/Idle__003.png</file>
+        <file>Resources/Character/Idle__004.png</file>
+        <file>Resources/Character/Idle__005.png</file>
+        <file>Resources/Character/Idle__006.png</file>
+        <file>Resources/Character/Idle__007.png</file>
+        <file>Resources/Character/Idle__008.png</file>
+        <file>Resources/Character/Idle__009.png</file>
+        <file>Resources/Character/Jump__000.png</file>
+        <file>Resources/Character/Jump__001.png</file>
+        <file>Resources/Character/Jump__002.png</file>
+        <file>Resources/Character/Jump__003.png</file>
+        <file>Resources/Character/Jump__004.png</file>
+        <file>Resources/Character/Jump__005.png</file>
+        <file>Resources/Character/Jump__006.png</file>
+        <file>Resources/Character/Jump__007.png</file>
+        <file>Resources/Character/Jump__008.png</file>
+        <file>Resources/Character/Jump__009.png</file>
+        <file>Resources/Character/Jump_Attack__000.png</file>
+        <file>Resources/Character/Jump_Attack__001.png</file>
+        <file>Resources/Character/Jump_Attack__002.png</file>
+        <file>Resources/Character/Jump_Attack__003.png</file>
+        <file>Resources/Character/Jump_Attack__004.png</file>
+        <file>Resources/Character/Jump_Attack__005.png</file>
+        <file>Resources/Character/Jump_Attack__006.png</file>
+        <file>Resources/Character/Jump_Attack__007.png</file>
+        <file>Resources/Character/Jump_Attack__008.png</file>
+        <file>Resources/Character/Jump_Attack__009.png</file>
+        <file>Resources/Character/Jump_Throw__000.png</file>
+        <file>Resources/Character/Jump_Throw__001.png</file>
+        <file>Resources/Character/Jump_Throw__002.png</file>
+        <file>Resources/Character/Jump_Throw__003.png</file>
+        <file>Resources/Character/Jump_Throw__004.png</file>
+        <file>Resources/Character/Jump_Throw__005.png</file>
+        <file>Resources/Character/Jump_Throw__006.png</file>
+        <file>Resources/Character/Jump_Throw__007.png</file>
+        <file>Resources/Character/Jump_Throw__008.png</file>
+        <file>Resources/Character/Jump_Throw__009.png</file>
+        <file>Resources/Character/Run__000.png</file>
+        <file>Resources/Character/Run__001.png</file>
+        <file>Resources/Character/Run__002.png</file>
+        <file>Resources/Character/Run__003.png</file>
+        <file>Resources/Character/Run__004.png</file>
+        <file>Resources/Character/Run__005.png</file>
+        <file>Resources/Character/Run__006.png</file>
+        <file>Resources/Character/Run__007.png</file>
+        <file>Resources/Character/Run__008.png</file>
+        <file>Resources/Character/Run__009.png</file>
+        <file>Resources/Character/Slide__000.png</file>
+        <file>Resources/Character/Slide__001.png</file>
+        <file>Resources/Character/Slide__002.png</file>
+        <file>Resources/Character/Slide__003.png</file>
+        <file>Resources/Character/Slide__004.png</file>
+        <file>Resources/Character/Slide__005.png</file>
+        <file>Resources/Character/Slide__006.png</file>
+        <file>Resources/Character/Slide__007.png</file>
+        <file>Resources/Character/Slide__008.png</file>
+        <file>Resources/Character/Slide__009.png</file>
+        <file>Resources/Character/Throw__000.png</file>
+        <file>Resources/Character/Throw__001.png</file>
+        <file>Resources/Character/Throw__002.png</file>
+        <file>Resources/Character/Throw__003.png</file>
+        <file>Resources/Character/Throw__004.png</file>
+        <file>Resources/Character/Throw__005.png</file>
+        <file>Resources/Character/Throw__006.png</file>
+        <file>Resources/Character/Throw__007.png</file>
+        <file>Resources/Character/Throw__008.png</file>
+        <file>Resources/Character/Throw__009.png</file>
+        <file>Resources/Character/Glide__000.png</file>
+        <file>Resources/Character/Glide__001.png</file>
+        <file>Resources/Character/Glide__002.png</file>
+        <file>Resources/Character/Glide__003.png</file>
+        <file>Resources/Character/Glide__004.png</file>
+        <file>Resources/Character/Glide__005.png</file>
+        <file>Resources/Character/Glide__006.png</file>
+        <file>Resources/Character/Glide__007.png</file>
+        <file>Resources/Character/Glide__008.png</file>
+        <file>Resources/Character/Glide__009.png</file>
+    </qresource>
+    <qresource prefix="/new/Resources/Weapons">
+        <file>Resources/Weapons/Kunai.png</file>
+    </qresource>
+    <qresource prefix="/new/Resources/Zombie">
+        <file>Resources/Zombie/Attack (1).png</file>
+        <file>Resources/Zombie/Attack (2).png</file>
+        <file>Resources/Zombie/Attack (3).png</file>
+        <file>Resources/Zombie/Attack (4).png</file>
+        <file>Resources/Zombie/Attack (5).png</file>
+        <file>Resources/Zombie/Attack (6).png</file>
+        <file>Resources/Zombie/Attack (7).png</file>
+        <file>Resources/Zombie/Attack (8).png</file>
+        <file>Resources/Zombie/Dead (1).png</file>
+        <file>Resources/Zombie/Dead (2).png</file>
+        <file>Resources/Zombie/Dead (3).png</file>
+        <file>Resources/Zombie/Dead (4).png</file>
+        <file>Resources/Zombie/Dead (5).png</file>
+        <file>Resources/Zombie/Dead (6).png</file>
+        <file>Resources/Zombie/Dead (7).png</file>
+        <file>Resources/Zombie/Dead (8).png</file>
+        <file>Resources/Zombie/Dead (9).png</file>
+        <file>Resources/Zombie/Dead (10).png</file>
+        <file>Resources/Zombie/Dead (11).png</file>
+        <file>Resources/Zombie/Dead (12).png</file>
+        <file>Resources/Zombie/Idle (1).png</file>
+        <file>Resources/Zombie/Idle (2).png</file>
+        <file>Resources/Zombie/Idle (3).png</file>
+        <file>Resources/Zombie/Idle (4).png</file>
+        <file>Resources/Zombie/Idle (5).png</file>
+        <file>Resources/Zombie/Idle (6).png</file>
+        <file>Resources/Zombie/Idle (7).png</file>
+        <file>Resources/Zombie/Idle (8).png</file>
+        <file>Resources/Zombie/Idle (9).png</file>
+        <file>Resources/Zombie/Idle (10).png</file>
+        <file>Resources/Zombie/Idle (11).png</file>
+        <file>Resources/Zombie/Idle (12).png</file>
+        <file>Resources/Zombie/Idle (13).png</file>
+        <file>Resources/Zombie/Idle (14).png</file>
+        <file>Resources/Zombie/Idle (15).png</file>
+        <file>Resources/Zombie/Walk (1).png</file>
+        <file>Resources/Zombie/Walk (2).png</file>
+        <file>Resources/Zombie/Walk (3).png</file>
+        <file>Resources/Zombie/Walk (4).png</file>
+        <file>Resources/Zombie/Walk (5).png</file>
+        <file>Resources/Zombie/Walk (6).png</file>
+        <file>Resources/Zombie/Walk (7).png</file>
+        <file>Resources/Zombie/Walk (8).png</file>
+        <file>Resources/Zombie/Walk (9).png</file>
+        <file>Resources/Zombie/Walk (10).png</file>
+    </qresource>
+    <qresource prefix="/new/Resources/Blood">
+        <file>Resources/Blood/Blood_1.png</file>
+        <file>Resources/Blood/Blood_2.png</file>
+        <file>Resources/Blood/Blood_3.png</file>
+        <file>Resources/Blood/Blood_4.png</file>
+        <file>Resources/Blood/Blood_5.png</file>
+        <file>Resources/Blood/Blood_6.png</file>
+        <file>Resources/Blood/Blood_7.png</file>
+        <file>Resources/Blood/Blood_8.png</file>
+        <file>Resources/Blood/Blood_9.png</file>
+    </qresource>
+</RCC>
